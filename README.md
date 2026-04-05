@@ -15,7 +15,7 @@
 
 ## 📖 About The Project
 
-**EchoSight** (originally _Occhio Sonoro_) is a hardware/software project I developed for the _Premio Sorint GFMarilli 2025_. The goal was to build a low-cost, portable system to help visually impaired individuals navigate obstacles using "digital echolocation".
+**EchoSight** (originally _Occhio Sonoro_) is a hardware/software project I developed for the _Sorint GFMarilli 2025_. The goal was to build a low-cost, portable system to help visually impaired individuals navigate obstacles using "digital echolocation".
 
 ## ✨ Key Features
 
